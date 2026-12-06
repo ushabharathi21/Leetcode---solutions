@@ -228,6 +228,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/1991-find-the-middle-index-in-array) |
 | [2029-stone-game-ix](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2029-stone-game-ix) |
+| [2097-valid-arrangement-of-pairs](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -527,6 +528,7 @@
 | [0733-flood-fill](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0733-flood-fill) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
+| [2097-valid-arrangement-of-pairs](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3310-remove-methods-from-project) |
@@ -639,6 +641,7 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2685-count-the-number-of-complete-components) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -738,4 +741,16 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
