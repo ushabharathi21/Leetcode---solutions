@@ -1,17 +1,37 @@
 class Solution {
 public:
     int thirdMax(vector<int>& nums) {
-        priority_queue<int>pq;
-        set<int>s;
-        for(int i : nums){
-            if(s.count(i)) continue;
-            s.insert(i);
-            pq.push(i);
+
+        long long firstMax = LLONG_MIN;
+        long long secondMax = LLONG_MIN;
+        long long thirdMax = LLONG_MIN;
+
+        for(int i = 0; i < nums.size(); i++) {
+
+            if(nums[i] == firstMax ||
+               nums[i] == secondMax ||
+               nums[i] == thirdMax) {
+                continue;
+            }
+
+            if(nums[i] > firstMax) {
+                thirdMax = secondMax;
+                secondMax = firstMax;
+                firstMax = nums[i];
+            }
+            else if(nums[i] > secondMax) {
+                thirdMax = secondMax;
+                secondMax = nums[i];
+            }
+            else if(nums[i] > thirdMax) {
+                thirdMax = nums[i];
+            }
         }
-        int n = pq.size();
-        if(n<3) return pq.top();
-        pq.pop();
-        pq.pop();
-        return pq.top();
+
+        if(thirdMax == LLONG_MIN) {
+            return firstMax;
+        }
+
+        return thirdMax;
     }
 };
