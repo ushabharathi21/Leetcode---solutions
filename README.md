@@ -193,6 +193,7 @@
 | [0119-pascals-triangle-ii](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0119-pascals-triangle-ii) |
 | [0135-candy](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0136-single-number) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0174-dungeon-game](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0174-dungeon-game) |
 | [0189-rotate-array](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0198-house-robber) |
@@ -275,6 +276,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0222-count-complete-tree-nodes](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0222-count-complete-tree-nodes) |
 | [0349-intersection-of-two-arrays](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -308,6 +310,7 @@
 | [0031-next-permutation](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0031-next-permutation) |
 | [0088-merge-sorted-array](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0088-merge-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0151-reverse-words-in-a-string) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0344-reverse-string) |
