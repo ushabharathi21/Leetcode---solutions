@@ -42,6 +42,7 @@
 | [1952-three-divisors](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2029-stone-game-ix) |
+| [2582-pass-the-pillow](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2582-pass-the-pillow) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3312-sorted-gcd-pair-queries](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
@@ -529,6 +530,7 @@
 | [1920-build-array-from-permutation](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2582-pass-the-pillow](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2582-pass-the-pillow) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Tree
