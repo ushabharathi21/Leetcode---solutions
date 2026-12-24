@@ -24,6 +24,7 @@
 | [0258-add-digits](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0412-fizz-buzz) |
@@ -743,6 +744,7 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0319-bulb-switcher) |
 ## Game Theory
 |  |
 | ------- |
