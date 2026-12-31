@@ -107,6 +107,7 @@
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -281,6 +282,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3745-maximize-expression-of-three-elements](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3745-maximize-expression-of-three-elements) |
+| [3842-toggle-light-bulbs](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3903-smallest-stable-index-i](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3903-smallest-stable-index-i) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -368,6 +370,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3745-maximize-expression-of-three-elements](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3745-maximize-expression-of-three-elements) |
+| [3842-toggle-light-bulbs](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Dynamic Programming
 |  |
@@ -546,6 +549,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2582-pass-the-pillow](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2582-pass-the-pillow) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Tree
 |  |
