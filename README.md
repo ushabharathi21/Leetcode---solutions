@@ -100,6 +100,7 @@
 | [1748-sum-of-unique-elements](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/1748-sum-of-unique-elements) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2262-total-appeal-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -264,6 +265,7 @@
 | [2097-valid-arrangement-of-pairs](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2104-sum-of-subarray-ranges](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -553,6 +555,7 @@
 | [1920-build-array-from-permutation](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2295-replace-elements-in-an-array](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2582-pass-the-pillow](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2582-pass-the-pillow) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3842-toggle-light-bulbs) |
