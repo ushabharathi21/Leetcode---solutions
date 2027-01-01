@@ -101,6 +101,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2295-replace-elements-in-an-array) |
+| [2301-match-substring-after-replacement](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2301-match-substring-after-replacement) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -154,6 +155,7 @@
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2262-total-appeal-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2301-match-substring-after-replacement) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -266,6 +268,7 @@
 | [2104-sum-of-subarray-ranges](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2295-replace-elements-in-an-array) |
+| [2301-match-substring-after-replacement](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2301-match-substring-after-replacement) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -753,6 +756,7 @@
 | ------- |
 | [0796-rotate-string](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/0796-rotate-string) |
 | [1668-maximum-repeating-substring](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/1668-maximum-repeating-substring) |
+| [2301-match-substring-after-replacement](https://github.com/ushabharathi21/Leetcode---solutions/tree/master/2301-match-substring-after-replacement) |
 ## Bucket Sort
 |  |
 | ------- |
